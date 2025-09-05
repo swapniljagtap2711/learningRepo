@@ -2,6 +2,7 @@ abstract class Aa{
 
 abstract void show();
 
+
 void demo(){
 System.out.println("demo normal...");
 }
